@@ -1,0 +1,72 @@
+site_name: RAG Grant Extraction System
+site_description: Documentation for the RAG-based Grant Data Extraction System
+site_author: CRF Team
+repo_url: https://github.com/Novita-R-D/crf-rag-v1
+site_url: https://Novita-R-D.github.io/crf-rag-v1/
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+    - content.code.annotate
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Architecture:
+    - Overview: architecture/overview.md
+    - Class Diagrams: architecture/class-diagrams.md
+    - Data Flow: architecture/data-flow.md
+    - Sequence Diagrams: architecture/sequence-diagrams.md
+    - Extraction System Design: architecture/overview-extraction-system-design.md
+  - Modules:
+    - Database: modules/database.md
+    - Ingestion: modules/ingestion.md
+    - Classifier: modules/classifier.md
+    - Field Extractor: modules/extractor.md
+    - LLM Backends: modules/llm_backends.md
+    - Entity Resolver: modules/entity_resolver.md
+    - Deduplicator: modules/deduplicator.md
+    - Pipeline: modules/pipeline.md
+  - Guides:
+    - Getting Started: guides/getting-started.md
+    - Configuration: guides/configuration.md
+  - Options Analysis:
+    - OCR Benchmark (Comparison): options-analysis/OCR_BENCHMARK_COMPARISON.md
+    - OCR Benchmark (Diagrams): options-analysis/OCR_BENCHMARK_DIAGRAMS.md
+    - Azure OCR Hosting Case Study: options-analysis/AZURE_OCR_HOSTING_CASE_STUDY.md
+    - Technology Decision Matrix: options-analysis/technology_decision_matrix.md
+    - MLX Models Notes: options-analysis/mlx_models_readme.md
+    - Various Model Notes: options-analysis/various_models_readmes.md
+  - Archive Docs:
+    - Data Flows and Relationships: archive-docs/DATA_FLOWS_AND_RELATIONSHIPS.md
+    - Docling Setup Guide: archive-docs/DOCLING_SETUP_GUIDE.md
+    - Notebook 05 Summary: archive-docs/NOTEBOOK-05-SUMMARY.md
+    - Ragflow Notes: archive-docs/ragflow_readme.md
+  - Reference:
+    - Schema: reference/schema.md
+    - Document Types: reference/document-types.md
